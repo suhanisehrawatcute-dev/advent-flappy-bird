@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cygks47bgrben"]
+
+[ext_resource type="Script" uid="uid://bn1ih2bx0spg3" path="res://scenes/scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://clbodp277h4tm" path="res://duck.png" id="2_g2els"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(110, 103)
+
+[node name="Player" type="CharacterBody2D" unique_id=4894750]
+motion_mode = 1
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=863558892]
+texture = ExtResource("2_g2els")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=335414802]
+position = Vector2(2, 0.5)
+shape = SubResource("RectangleShape2D_g2els")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=78185493]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
